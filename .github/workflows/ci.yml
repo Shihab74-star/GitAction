@@ -1,4 +1,4 @@
-name: CI Pipeline - C++ App
+name: CI Pipeline - C App
 
 on:
   push:
